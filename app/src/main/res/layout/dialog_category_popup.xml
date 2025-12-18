@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="22dp"
+    android:background="@drawable/sections2_bg">
+
+    <TextView
+        android:id="@+id/currentCategoryTv"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Your current category is:"
+        android:fontFamily="@font/inter"
+        android:textStyle="bold"
+        android:textColor="@color/violet"
+        android:paddingBottom="12dp"
+        android:textSize="16sp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Pick your new category:"
+        android:fontFamily="@font/inter"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        android:paddingBottom="8dp"
+        android:textColor="@color/black"/>
+
+    <!-- Category 1 -->
+    <LinearLayout
+        android:id="@+id/pickCat1"
+        android:orientation="horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:background="@drawable/blue_bg"
+        android:gravity="center_vertical"
+        android:padding="7dp"
+        android:layout_marginBottom="7dp">
+
+        <ImageView
+            android:id="@+id/pickCatImg1"
+            android:layout_width="42dp"
+            android:layout_height="42dp"
+            android:src="@drawable/preventing"/>
+
+        <TextView
+            android:id="@+id/pickCatTitle1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="20dp"
+            android:text="Preventing Pregnancy"
+            android:textColor="@color/white"
+            android:fontFamily="@font/inter"
+            android:textSize="17sp"
+            android:textStyle="bold"/>
+    </LinearLayout>
+
+    <!-- Category 2 -->
+    <LinearLayout
+        android:id="@+id/pickCat2"
+        android:orientation="horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:background="@drawable/green_bg"
+        android:gravity="center_vertical"
+        android:padding="7dp"
+        android:layout_marginBottom="7dp">
+
+        <ImageView
+            android:id="@+id/pickCatImg2"
+            android:layout_width="42dp"
+            android:layout_height="42dp"
+            android:src="@drawable/planning"/>
+        <TextView
+            android:id="@+id/pickCatTitle2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="20dp"
+            android:fontFamily="@font/inter"
+            android:text="Planning for Pregnancy"
+            android:textColor="@color/white"
+            android:textSize="17sp"
+            android:textStyle="bold"/>
+    </LinearLayout>
+
+    <!-- Category 3 -->
+    <LinearLayout
+        android:id="@+id/pickCat3"
+        android:orientation="horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:background="@drawable/dark_grey_bg"
+        android:gravity="center_vertical"
+        android:padding="7dp"
+        android:layout_marginBottom="15dp">
+
+        <ImageView
+            android:id="@+id/pickCatImg3"
+            android:layout_width="42dp"
+            android:layout_height="42dp"
+            android:src="@drawable/exploring_options"/>
+        <TextView
+            android:id="@+id/pickCatTitle3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="20dp"
+            android:text="Exploring Options"
+            android:textColor="@color/white"
+            android:fontFamily="@font/inter"
+            android:textSize="17sp"
+            android:textStyle="bold"/>
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/saveCategoryBtn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="SAVE"
+        android:textStyle="bold"
+        android:backgroundTint="@color/violet"
+        android:fontFamily="@font/inter"
+        android:textColor="@color/white"
+        android:layout_marginTop="5dp" />
+
+</LinearLayout>

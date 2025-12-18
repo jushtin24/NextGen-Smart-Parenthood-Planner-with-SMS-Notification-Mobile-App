@@ -1,0 +1,47 @@
+<resources>
+    <string name="app_name">NextGen</string>
+
+    <!-- UI Elements Text -->
+    <string name="signUpText"><u>Don\'t Have an Account? Sign Up Here!</u></string>
+    <string name="forgotPassword"><u>Forgot Password?</u></string>
+    <string name="haveAccountAlready"><u>Have an Account Already? Sign In Here!</u></string>
+    <string name="nextChat"><u>Have a question? Ask NextChat Now!</u></string>
+    <string name="ifWrongCategorization">If our assessment is wrong, please choose a different category.</string>
+    <string name="skipNow"><u>Skip for now</u></string>
+    <string name="fertilityTracking"><u>Access Fertility Tracking Here!</u></string>
+    <string name="editProfile"><u>Edit Profile</u></string>
+    <string name="editAddress"><u>Edit Address</u></string>
+    <string name="editCategory"><u>Edit Category</u></string>
+    <string name="editMedicalInfo"><u>Edit Medical Information</u></string>
+    <string name="connectGoogle"><u>Connect your Google Account</u></string>
+    <string name="addProfile"><u>Add Profile Picture</u></string>
+
+    <string name="getVerified"><u>Get Verified</u></string>
+    <string name="deleteAccount"><u>Want to delete your account?</u></string>
+    <string name="changeProfilePic"><u>Change Profile Picture</u></string>
+    <string name="selectHealthFacility"><u>Select Different Health Facility</u></string>
+
+    <!-- Categorization Text -->
+    <string name="preventing">Preventing Pregnancy</string>
+    <string name="planning">Planning for Pregnancy</string>
+    <string name="exploring">Exploring Options</string>
+
+    <string name="preventingInfo">You\'re not planning to get pregnant right now. We\'ll help you manage your reproductive health with confidence.</string>
+    <string name="planningInfo">You\'re actively trying or open to becoming pregnant. We\'ll support you with tools and guidance to help along the way.</string>
+    <string name="exploringInfo">You\'re not sure yet about your pregnancy plans, and that\'s okay. We\'re here to provide guidance and resources as you explore what\'s right for you.</string>
+
+    <!-- Medical Info Definitions -->
+    <string name="past_illness_info">Past illnesses include any significant health conditions you\'ve had in the past, like measles, asthma, or diabetes.</string>
+    <string name="surgeries_info">Mention any surgeries or hospitalizations you\'ve undergone.</string>
+    <string name="family_history_info">Include illnesses common in your family, such as heart disease, hypertension, or genetic disorders.</string>
+    <string name="allergy_info">Specify any allergies you have, such as to food, medication, dust, or pollen.</string>
+    <string name="lifestyle_info">Indicate any lifestyle factors like smoking, alcohol use, physical activity, or sleep habits.</string>
+    <string name="occupation_info">Provide your current job or source of income, which helps assess occupational health risks.</string>
+    <string name="title_activity_dashboard">DashboardActivity</string>
+    <string name="title_home">Home</string>
+    <string name="title_dashboard">Dashboard</string>
+    <string name="title_notifications">Notifications</string>
+    <string name="title_activity_medication">MedicationActivity</string>
+
+    <string name="default_web_client_id">247604988066-2agj25lg6qqbmo5jtcv00ih2re5m0244.apps.googleusercontent.com</string>
+</resources>

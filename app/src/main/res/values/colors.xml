@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="grey">#F2F2F7</color>
+    <color name="fontGrey">#1E1E1E</color>
+    <color name="violet">#811181</color>
+    <color name="blue">#1682DA</color>
+    <color name="darkGrey">#8B8B8B</color>
+    <color name="green">#8EC02E</color>
+    <color name="lightGreyforFont">#606060</color>
+    <color name="pink">#FF8098</color>
+    <color name="lightPink">#FFB7C5</color>
+    <color name="blueFeature">#0F96FC</color>
+    <color name="lightBlueFeature">#B7E0FF</color>
+    <color name="lightGreyFeature">#F2F2F7</color>
+    <color name="greyFeature">#DFDFDF</color>
+    <color name="red">#FF0000</color>
+</resources>

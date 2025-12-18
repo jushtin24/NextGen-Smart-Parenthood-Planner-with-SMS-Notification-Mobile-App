@@ -1,0 +1,772 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".CategorizationActivity"
+    android:background="@color/grey">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="40dp"
+        android:orientation="vertical"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:id="@+id/imageView"
+            android:layout_width="match_parent"
+            android:layout_height="300dp"
+            app:srcCompat="@drawable/logo" />
+
+        <TextView
+            android:id="@+id/textView2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/inter_extrabold"
+            android:text="Categorization"
+            android:textColor="@color/violet"
+            android:textSize="20sp" />
+
+        <TextView
+            android:id="@+id/textInfo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Let us know what you want and your feelings for us to determine your category (Preventing Pregnancy, Planning for Pregnancy, Exploring Options)."
+            android:textColor="@color/fontGrey"
+            android:textSize="10sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="15sp"/>
+
+            <!-- SECTION 1 -->
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fillViewport="true"
+            android:id="@+id/sectionOne">
+
+            <LinearLayout
+                android:id="@+id/section_One"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/section1"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/inter_extrabold"
+                    android:text="⚙️ Section 1: Basic Intent"
+                    android:textColor="@color/violet"
+                    android:layout_marginBottom="12sp"
+                    android:textSize="14sp" />
+
+                <TextView
+                    android:id="@+id/question1"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/inter"
+                    android:text="1. What best describes your current goal regarding pregnancy?"
+                    android:textColor="@color/violet"
+                    android:textStyle="bold"
+                    android:textSize="12sp" />
+
+                <RadioGroup
+                    android:id="@+id/choices1"
+                    android:orientation="vertical"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="16sp"
+                    android:layout_marginTop="16sp">
+
+                    <RadioButton
+                        android:id="@+id/choice11"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="I want to get pregnant soon"
+                        android:textSize="12sp"
+                        android:textColor="@color/fontGrey"
+                        android:padding="0sp"
+                        android:paddingStart="4sp"
+                        android:fontFamily="@font/inter"
+                        android:minHeight="0sp"
+                        android:lineSpacingExtra="0sp" />
+
+                    <RadioButton
+                        android:id="@+id/choice12"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/inter"
+                        android:text="I'm considering getting pregnant in the future"
+                        android:textSize="12sp"
+                        android:textColor="@color/fontGrey"
+                        android:padding="0sp"
+                        android:paddingStart="4sp"
+                        android:minHeight="0sp"
+                        android:lineSpacingExtra="0sp"/>
+
+                    <RadioButton
+                        android:id="@+id/choice13"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="I want to avoid pregnancy right now"
+                        android:textSize="12sp"
+                        android:padding="0sp"
+                        android:textColor="@color/fontGrey"
+                        android:fontFamily="@font/inter"
+                        android:paddingStart="4sp"
+                        android:minHeight="0sp"
+                        android:lineSpacingExtra="0sp"/>
+
+                    <RadioButton
+                        android:id="@+id/choice14"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="I never want to get pregnant"
+                        android:textSize="12sp"
+                        android:padding="0sp"
+                        android:textColor="@color/fontGrey"
+                        android:paddingStart="4sp"
+                        android:fontFamily="@font/inter"
+                        android:minHeight="0sp"
+                        android:lineSpacingExtra="0sp"/>
+
+                    <RadioButton
+                        android:id="@+id/choice15"
+                        android:layout_width="match_parent"
+                        android:textColor="@color/fontGrey"
+                        android:fontFamily="@font/inter"
+                        android:layout_height="wrap_content"
+                        android:text="I'm unsure / I'm still thinking about it"
+                        android:textSize="12sp"
+                        android:padding="0sp"
+                        android:paddingStart="4sp"
+                        android:minHeight="0dp"
+                        android:lineSpacingExtra="0dp"/>
+                </RadioGroup>
+
+                <Button
+                    android:id="@+id/proceed1Bt"
+                    android:layout_width="215sp"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:layout_marginTop="15sp"
+                    android:fontFamily="@font/inter"
+                    android:text="PROCEED"
+                    android:backgroundTint="@color/violet"
+                    android:textColor="@android:color/white"
+                    android:textStyle="bold" />
+            </LinearLayout>
+        </ScrollView>
+
+
+        <!-- Section 2 (Initially Hidden) -->
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:fillViewport="true"
+            android:visibility="gone"
+            android:id="@+id/sectionTwo">
+
+            <LinearLayout
+                android:id="@+id/section_Two"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/section2"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/inter_extrabold"
+                    android:text="💡 Section 2: Timing and Lifestyle"
+                    android:textColor="@color/violet"
+                    android:layout_marginBottom="12sp"
+                    android:textSize="14sp" />
+
+                <TextView
+                    android:id="@+id/question2"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/inter"
+                    android:text="2. Are you currently trying to concieve?"
+                    android:textColor="@color/violet"
+                    android:textStyle="bold"
+                    android:textSize="12sp" />
+
+                <RadioGroup
+                    android:id="@+id/choices2"
+                    android:orientation="vertical"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="16dp"
+                    android:layout_marginTop="16dp">
+
+                    <RadioButton
+                        android:id="@+id/choice21"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Yes"
+                        android:textColor="@color/fontGrey"
+                        android:textSize="12sp"
+                        android:padding="0dp"
+                        android:fontFamily="@font/inter"
+                        android:paddingStart="4dp"
+                        android:minHeight="0dp"
+                        android:lineSpacingExtra="0dp" />
+
+                    <RadioButton
+                        android:id="@+id/choice22"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="No"
+                        android:textSize="12sp"
+                        android:padding="0dp"
+                        android:textColor="@color/fontGrey"
+                        android:fontFamily="@font/inter"
+                        android:paddingStart="4dp"
+                        android:minHeight="0dp"
+                        android:lineSpacingExtra="0dp"/>
+
+                    <RadioButton
+                        android:id="@+id/choice23"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Not yet, but planning to start soon"
+                        android:textSize="12sp"
+                        android:padding="0dp"
+                        android:textColor="@color/fontGrey"
+                        android:fontFamily="@font/inter"
+                        android:paddingStart="4dp"
+                        android:minHeight="0dp"
+                        android:lineSpacingExtra="0dp"/>
+
+                    <RadioButton
+                        android:id="@+id/choice24"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="No, and I want to prevent pregancy"
+                        android:textSize="12sp"
+                        android:padding="0dp"
+                        android:paddingStart="4dp"
+                        android:fontFamily="@font/inter"
+                        android:textColor="@color/fontGrey"
+                        android:minHeight="0dp"
+                        android:lineSpacingExtra="0dp"/>
+                </RadioGroup>
+
+                <TextView
+                    android:id="@+id/question3"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/inter"
+                    android:text="3. Are you currently using any birth control methods?"
+                    android:textColor="@color/violet"
+                    android:textStyle="bold"
+                    android:textSize="12sp" />
+
+                <RadioGroup
+                    android:id="@+id/choices3"
+                    android:orientation="vertical"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="16dp"
+                    android:layout_marginTop="16dp">
+
+                    <RadioButton
+                        android:id="@+id/choice31"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Yes - hormonal (e.g., pill, patch, IUD, implant)"
+                        android:textSize="12sp"
+                        android:textColor="@color/fontGrey"
+                        android:fontFamily="@font/inter"
+                        android:padding="0dp"
+                        android:paddingStart="4dp"
+                        android:minHeight="0dp"
+                        android:lineSpacingExtra="0dp" />
+
+                    <RadioButton
+                        android:id="@+id/choice32"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Yes - barrier (e.g., condoms)"
+                        android:textSize="12sp"
+                        android:textColor="@color/fontGrey"
+                        android:padding="0dp"
+                        android:fontFamily="@font/inter"
+                        android:paddingStart="4dp"
+                        android:minHeight="0dp"
+                        android:lineSpacingExtra="0dp"/>
+
+                    <RadioButton
+                        android:id="@+id/choice33"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/inter"
+                        android:text="Yes - natural (e.g., fertility tracking, withdrawal)"
+                        android:textSize="12sp"
+                        android:textColor="@color/fontGrey"
+                        android:padding="0dp"
+                        android:paddingStart="4dp"
+                        android:minHeight="0dp"
+                        android:lineSpacingExtra="0dp"/>
+
+                    <RadioButton
+                        android:id="@+id/choice34"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="No, but I want to start"
+                        android:textSize="12sp"
+                        android:padding="0dp"
+                        android:textColor="@color/fontGrey"
+                        android:paddingStart="4dp"
+                        android:minHeight="0dp"
+                        android:lineSpacingExtra="0dp"/>
+
+                    <RadioButton
+                        android:id="@+id/choice35"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="No, and I don't plan to"
+                        android:textSize="12sp"
+                        android:textColor="@color/fontGrey"
+                        android:padding="0dp"
+                        android:paddingStart="4dp"
+                        android:fontFamily="@font/inter"
+                        android:minHeight="0dp"
+                        android:lineSpacingExtra="0dp"/>
+                </RadioGroup>
+
+                <Button
+                    android:id="@+id/proceed2Bt"
+                    android:layout_width="215dp"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:fontFamily="@font/inter"
+                    android:layout_marginTop="15dp"
+                    android:backgroundTint="@color/violet"
+                    android:text="PROCEED"
+                    android:textColor="@android:color/white"
+                    android:textStyle="bold" />
+        </LinearLayout>
+        </ScrollView>
+
+        <!-- SECTION 3 -->
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:fillViewport="true"
+            android:visibility="gone"
+            android:id="@+id/sectionThree">
+
+            <LinearLayout
+                android:id="@+id/section_Three"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/section3"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/inter_extrabold"
+                    android:text="🩺 Section 3: Health and Medical Context"
+                    android:textColor="@color/violet"
+                    android:layout_marginBottom="12dp"
+                    android:textSize="14sp" />
+
+                <TextView
+                    android:id="@+id/question4"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/inter"
+                    android:text="4. Have you consulted with a healthcare provider about your reproductive goals?"
+                    android:textColor="@color/violet"
+                    android:textStyle="bold"
+                    android:textSize="12sp" />
+
+                <RadioGroup
+                    android:id="@+id/choices4"
+                    android:orientation="vertical"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="16dp"
+                    android:layout_marginTop="16dp">
+
+                    <RadioButton
+                        android:id="@+id/choice41"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Yes - about getting pregnant"
+                        android:textSize="12sp"
+                        android:textColor="@color/fontGrey"
+                        android:padding="0dp"
+                        android:fontFamily="@font/inter"
+                        android:paddingStart="4dp"
+                        android:minHeight="0dp"
+                        android:lineSpacingExtra="0dp" />
+
+                    <RadioButton
+                        android:id="@+id/choice42"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Yes - about preventing pregnancy"
+                        android:textSize="12sp"
+                        android:padding="0dp"
+                        android:fontFamily="@font/inter"
+                        android:paddingStart="4dp"
+                        android:textColor="@color/fontGrey"
+                        android:minHeight="0dp"
+                        android:lineSpacingExtra="0dp"/>
+
+                    <RadioButton
+                        android:id="@+id/choice43"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="No - but I plan to"
+                        android:textSize="12sp"
+                        android:padding="0dp"
+                        android:fontFamily="@font/inter"
+                        android:paddingStart="4dp"
+                        android:minHeight="0dp"
+                        android:textColor="@color/fontGrey"
+                        android:lineSpacingExtra="0dp"/>
+
+                    <RadioButton
+                        android:id="@+id/choice44"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="No - and I'm not sure if I need to"
+                        android:textSize="12sp"
+                        android:padding="0dp"
+                        android:fontFamily="@font/inter"
+                        android:paddingStart="4dp"
+                        android:textColor="@color/fontGrey"
+                        android:minHeight="0dp"
+                        android:lineSpacingExtra="0dp"/>
+
+                </RadioGroup>
+
+                <Button
+                    android:id="@+id/proceed3Bt"
+                    android:layout_width="215dp"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:layout_marginTop="15dp"
+                    android:fontFamily="@font/inter"
+                    android:backgroundTint="@color/violet"
+                    android:text="PROCEED"
+                    android:textColor="@android:color/white"
+                    android:textStyle="bold" />
+            </LinearLayout>
+        </ScrollView>
+
+        <!-- Section 4 (Initially Hidden) -->
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:fillViewport="true"
+            android:visibility="gone"
+            android:id="@+id/sectionFour">
+
+            <LinearLayout
+                android:id="@+id/section_Four"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/section4"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/inter_extrabold"
+                    android:text="💬 Section 4: Timing and Lifestyle"
+                    android:textColor="@color/violet"
+                    android:layout_marginBottom="12dp"
+                    android:textSize="1sp" />
+
+                <TextView
+                    android:id="@+id/question5"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/inter"
+                    android:text="5. If you were to become pregnant right now, how would you feel?"
+                    android:textColor="@color/violet"
+                    android:textStyle="bold"
+                    android:textSize="12sp" />
+
+                <RadioGroup
+                    android:id="@+id/choices5"
+                    android:orientation="vertical"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="16dp"
+                    android:layout_marginTop="16dp">
+
+                    <RadioButton
+                        android:id="@+id/choice51"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Excited and ready"
+                        android:textSize="12sp"
+                        android:textColor="@color/fontGrey"
+                        android:padding="0dp"
+                        android:fontFamily="@font/inter"
+                        android:paddingStart="4dp"
+                        android:minHeight="0dp"
+                        android:lineSpacingExtra="0dp" />
+
+                    <RadioButton
+                        android:id="@+id/choice52"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Okay but not ideal"
+                        android:textSize="12sp"
+                        android:padding="0dp"
+                        android:fontFamily="@font/inter"
+                        android:paddingStart="4dp"
+                        android:textColor="@color/fontGrey"
+                        android:minHeight="0dp"
+                        android:lineSpacingExtra="0dp"/>
+
+                    <RadioButton
+                        android:id="@+id/choice53"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Worried or unprepared"
+                        android:textSize="12sp"
+                        android:padding="0dp"
+                        android:paddingStart="4dp"
+                        android:fontFamily="@font/inter"
+                        android:minHeight="0dp"
+                        android:textColor="@color/fontGrey"
+                        android:lineSpacingExtra="0dp"/>
+
+                    <RadioButton
+                        android:id="@+id/choice54"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Devastated - I really want to avoid it"
+                        android:textSize="12sp"
+                        android:padding="0dp"
+                        android:fontFamily="@font/inter"
+                        android:textColor="@color/fontGrey"
+                        android:paddingStart="4dp"
+                        android:minHeight="0dp"
+                        android:lineSpacingExtra="0dp"/>
+                </RadioGroup>
+
+                <TextView
+                    android:id="@+id/question6"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/inter"
+                    android:text="6. When do you ideally want  to have children"
+                    android:textColor="@color/violet"
+                    android:textStyle="bold"
+                    android:textSize="12sp" />
+
+                <RadioGroup
+                    android:id="@+id/choices6"
+                    android:orientation="vertical"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="16dp"
+                    android:layout_marginTop="16dp">
+
+                    <RadioButton
+                        android:id="@+id/choice61"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="As soon as possible"
+                        android:textSize="12sp"
+                        android:fontFamily="@font/inter"
+                        android:padding="0dp"
+                        android:paddingStart="4dp"
+                        android:textColor="@color/fontGrey"
+                        android:minHeight="0dp"
+                        android:lineSpacingExtra="0dp" />
+
+                    <RadioButton
+                        android:id="@+id/choice62"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/inter"
+                        android:text="Within 1-2 years"
+                        android:textSize="12sp"
+                        android:padding="0dp"
+                        android:paddingStart="4dp"
+                        android:minHeight="0dp"
+                        android:textColor="@color/fontGrey"
+                        android:lineSpacingExtra="0dp"/>
+
+                    <RadioButton
+                        android:id="@+id/choice63"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="After 3+ years"
+                        android:textSize="12sp"
+                        android:textColor="@color/fontGrey"
+                        android:fontFamily="@font/inter"
+                        android:padding="0dp"
+                        android:paddingStart="4dp"
+                        android:minHeight="0dp"
+                        android:lineSpacingExtra="0dp"/>
+
+                    <RadioButton
+                        android:id="@+id/choice64"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="I don't want children"
+                        android:textSize="12sp"
+                        android:padding="0dp"
+                        android:paddingStart="4dp"
+                        android:fontFamily="@font/inter"
+                        android:minHeight="0dp"
+                        android:textColor="@color/fontGrey"
+                        android:lineSpacingExtra="0dp"/>
+
+                    <RadioButton
+                        android:id="@+id/choice65"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="I'm unsure"
+                        android:textSize="12sp"
+                        android:fontFamily="@font/inter"
+                        android:padding="0dp"
+                        android:paddingStart="4dp"
+                        android:textColor="@color/fontGrey"
+                        android:minHeight="0dp"
+                        android:lineSpacingExtra="0dp"/>
+                </RadioGroup>
+
+                <Button
+                    android:id="@+id/proceed4Bt"
+                    android:layout_width="215dp"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:fontFamily="@font/inter"
+                    android:layout_marginTop="15dp"
+                    android:backgroundTint="@color/violet"
+                    android:text="PROCEED"
+                    android:textColor="@android:color/white"
+                    android:textStyle="bold" />
+            </LinearLayout>
+        </ScrollView>
+
+        <!-- SECTION 5 -->
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:fillViewport="true"
+            android:visibility="gone"
+            android:id="@+id/sectionFive">
+            <LinearLayout
+                android:id="@+id/section_Five"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/section5"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/inter_extrabold"
+                    android:text="❤️ Section 5: Partner and Support"
+                    android:textColor="@color/violet"
+                    android:layout_marginBottom="12dp"
+                    android:textSize="14sp" />
+
+                <TextView
+                    android:id="@+id/question7"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/inter"
+                    android:text="7. Does your partner (if any) share your current reproductive goals?"
+                    android:textColor="@color/violet"
+                    android:textStyle="bold"
+                    android:textSize="12sp" />
+
+                <RadioGroup
+                    android:id="@+id/choices7"
+                    android:orientation="vertical"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="16dp"
+                    android:layout_marginTop="16dp">
+
+                    <RadioButton
+                        android:id="@+id/choice71"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Yes, we are aligned"
+                        android:fontFamily="@font/inter"
+                        android:textSize="12sp"
+                        android:padding="0dp"
+                        android:textColor="@color/fontGrey"
+                        android:paddingStart="4dp"
+                        android:minHeight="0dp"
+                        android:lineSpacingExtra="0dp" />
+
+                    <RadioButton
+                        android:id="@+id/choice72"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Somewhat, we've dicussed but not fully aligned"
+                        android:textSize="12sp"
+                        android:padding="0dp"
+                        android:fontFamily="@font/inter"
+                        android:textColor="@color/fontGrey"
+                        android:paddingStart="4dp"
+                        android:minHeight="0dp"
+                        android:lineSpacingExtra="0dp"/>
+
+                    <RadioButton
+                        android:id="@+id/choice73"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="No, we have different goals"
+                        android:textSize="12sp"
+                        android:padding="0dp"
+                        android:fontFamily="@font/inter"
+                        android:paddingStart="4dp"
+                        android:textColor="@color/fontGrey"
+                        android:minHeight="0dp"
+                        android:lineSpacingExtra="0dp"/>
+
+                    <RadioButton
+                        android:id="@+id/choice74"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="I don't have a partner"
+                        android:textSize="12sp"
+                        android:padding="0dp"
+                        android:fontFamily="@font/inter"
+                        android:textColor="@color/fontGrey"
+                        android:paddingStart="4dp"
+                        android:minHeight="0dp"
+                        android:lineSpacingExtra="0dp"/>
+                </RadioGroup>
+
+                <Button
+                    android:id="@+id/finalizeBt"
+                    android:layout_width="215dp"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:layout_marginTop="15dp"
+                    android:backgroundTint="@color/violet"
+                    android:fontFamily="@font/inter"
+                    android:text="FINALIZE"
+                    android:textColor="@android:color/white"
+                    android:textStyle="bold" />
+            </LinearLayout>
+        </ScrollView>
+
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

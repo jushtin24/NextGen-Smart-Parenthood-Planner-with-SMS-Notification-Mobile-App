@@ -1,0 +1,64 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="24dp"
+    android:background="@drawable/sections2_bg">
+
+    <EditText
+        android:id="@+id/editFirstName"
+        android:hint="First Name"
+        android:fontFamily="@font/inter"
+        style="@style/PopupEdit"/>
+    <EditText
+        android:id="@+id/editMiddleName"
+        android:hint="Middle Name (Optional)"
+        android:fontFamily="@font/inter"
+        style="@style/PopupEdit" />
+    <EditText
+        android:id="@+id/editLastName"
+        android:hint="Last Name"
+        android:fontFamily="@font/inter"
+        style="@style/PopupEdit" />
+    <EditText
+        android:id="@+id/editPhoneNumber"
+        android:hint="Phone Number"
+        style="@style/PopupEdit"
+        android:fontFamily="@font/inter"
+        android:inputType="phone" />
+    <EditText
+        android:id="@+id/editEmail"
+        android:hint="Email"
+        android:fontFamily="@font/inter"
+        style="@style/PopupEdit"
+        android:inputType="textEmailAddress" />
+    <RadioGroup
+        android:id="@+id/editSexGroup"
+        android:orientation="horizontal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+        <RadioButton
+            android:id="@+id/editSexMale"
+            android:text="Male"
+            android:layout_width="wrap_content"
+            android:fontFamily="@font/inter"
+            android:layout_height="wrap_content"/>
+        <RadioButton
+            android:id="@+id/editSexFemale"
+            android:text="Female"
+            android:fontFamily="@font/inter"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+    </RadioGroup>
+    <EditText
+        android:id="@+id/editBirthDate"
+        android:hint="Birthdate (MM/DD/YYYY)"
+        android:fontFamily="@font/inter"
+        style="@style/PopupEdit"
+        android:focusable="false"/>
+    <Button
+        android:id="@+id/btnSavePersonal"
+        android:text="Save"
+        android:fontFamily="@font/inter"
+        style="@style/PopupButton"/>
+</LinearLayout>

@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "247604988066",
+    "project_id": "nextgendb-fa632",
+    "storage_bucket": "nextgendb-fa632.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:247604988066:android:4b00ebdec729a4663caffb",
+        "android_client_info": {
+          "package_name": "com.example.nextgen"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "247604988066-e2vmotvm1komljrmik7ahi4llv757n38.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.nextgen",
+            "certificate_hash": "8ab22ea59615a53c366701b83acf18d55d3b029c"
+          }
+        },
+        {
+          "client_id": "247604988066-2agj25lg6qqbmo5jtcv00ih2re5m0244.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAxKPi4Bo5o6WzvIKSOoeUkotUi_1rsV58"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "247604988066-2agj25lg6qqbmo5jtcv00ih2re5m0244.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

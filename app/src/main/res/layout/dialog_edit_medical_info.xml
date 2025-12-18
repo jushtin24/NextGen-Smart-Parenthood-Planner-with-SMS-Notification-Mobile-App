@@ -1,0 +1,48 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/sections2_bg">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <EditText
+            android:id="@+id/editPastIllness"
+            android:hint="Past Illnesses"
+            android:fontFamily="@font/inter"
+            style="@style/PopupEdit"/>
+        <EditText
+            android:id="@+id/editSurgeries"
+            android:hint="Surgeries/Hospitalizations"
+            android:fontFamily="@font/inter"
+            style="@style/PopupEdit"/>
+        <EditText
+            android:id="@+id/editFamilyHistory"
+            android:hint="Family Medical History"
+            android:fontFamily="@font/inter"
+            style="@style/PopupEdit"/>
+        <EditText
+            android:id="@+id/editAllergy"
+            android:hint="Allergy"
+            android:fontFamily="@font/inter"
+            style="@style/PopupEdit"/>
+        <EditText
+            android:id="@+id/editLifestyle"
+            android:hint="Lifestyle"
+            android:fontFamily="@font/inter"
+            style="@style/PopupEdit"/>
+        <EditText
+            android:id="@+id/editOccupation"
+            android:hint="Occupation"
+            android:fontFamily="@font/inter"
+            style="@style/PopupEdit"/>
+        <Button
+            android:id="@+id/btnSaveMedical"
+            android:text="Save"
+            android:fontFamily="@font/inter"
+            style="@style/PopupButton"/>
+    </LinearLayout>
+</ScrollView>

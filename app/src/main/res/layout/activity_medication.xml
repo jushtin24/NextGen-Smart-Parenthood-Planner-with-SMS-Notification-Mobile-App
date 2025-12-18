@@ -1,0 +1,383 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MedicationActivity"
+    android:background="@color/grey">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="40dp"
+        android:orientation="vertical"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="25dp">
+
+            <ImageView
+                android:id="@+id/logo"
+                android:layout_width="70dp"
+                android:layout_height="70dp"
+                app:srcCompat="@drawable/logo_no_text" />
+
+            <TextView
+                android:id="@+id/textView2"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginHorizontal="8dp"
+                android:layout_gravity="center"
+                android:fontFamily="@font/inter_extrabold"
+                android:text="Medications"
+                android:textColor="@color/fontGrey"
+                android:textSize="24sp" />
+
+            <ImageView
+                android:id="@+id/profile"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:layout_gravity="center_vertical"
+                android:clickable="true"
+                android:scaleType="centerCrop"
+                android:background="@drawable/circle_mask"
+                android:src="@drawable/placeholder_image"
+                android:clipToOutline="true"/>
+        </LinearLayout>
+
+        <ScrollView
+            android:id="@+id/sectionOne"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fillViewport="true">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/textView1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/inter_extrabold"
+                    android:text="Scheduled"
+                    android:textColor="@color/fontGrey"
+                    android:layout_marginTop="20dp"
+                    android:layout_marginBottom="10dp"
+                    android:textSize="20sp" />
+
+                <LinearLayout
+                    android:id="@+id/logContainer"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:background="@drawable/sections_bg"
+                    android:clickable="true" />
+
+                <TextView
+                    android:id="@+id/noMedsText"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="No Medication is Set"
+                    android:layout_margin="20dp"
+                    android:textColor="@color/fontGrey"
+                    android:textStyle="bold"
+                    android:visibility="gone"
+                    android:layout_gravity="center"
+                    android:fontFamily="@font/inter"
+                    android:textSize="12sp" />
+
+                <LinearLayout
+                    android:id="@+id/asNeededContainer"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:background="@drawable/sections_bg"
+                    android:clickable="true" />
+
+                <TextView
+                    android:id="@+id/noMedsTextasNeeded"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="No Medication is Set"
+                    android:layout_margin="20dp"
+                    android:textColor="@color/fontGrey"
+                    android:textStyle="bold"
+                    android:visibility="gone"
+                    android:layout_gravity="center"
+                    android:fontFamily="@font/inter"
+                    android:textSize="12sp" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:id="@+id/addMedication"
+                    android:layout_marginTop="20dp"
+                    android:layout_marginBottom="20dp"
+                    android:padding="20dp"
+                    android:background="@drawable/sections_bg">
+
+                    <TextView
+                        android:id="@+id/textView7"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/inter_extrabold"
+                        android:text="Add Medication"
+                        android:textColor="@color/fontGrey"
+                        android:textSize="20sp" />
+
+                    <EditText
+                        android:id="@+id/nameOfMedicationTxt"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginVertical="20dp"
+                        android:background="@drawable/edittext2_background"
+                        android:inputType="text"
+                        android:padding="12dp"
+                        android:text=""
+                        android:fontFamily="@font/inter"
+                        android:textColor="@android:color/black"
+                        android:textColorHint="@android:color/darker_gray"
+                        android:textSize="12sp"
+                        android:hint="Name of Medication"
+                        android:theme="@style/CustomEditTextTheme" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:id="@+id/textFrequency"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:text="Frequency:"
+                                android:textColor="@color/violet"
+                                android:textSize="12sp"
+                                android:textStyle="bold" />
+
+                            <com.google.android.material.textfield.TextInputLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:textColorHint="@android:color/darker_gray"
+                                android:hint="Once, Twice, or Thrice a day">
+
+                                <com.google.android.material.textfield.MaterialAutoCompleteTextView
+                                    android:id="@+id/frequencySelector"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:background="@drawable/edittext2_background"
+                                    android:fontFamily="@font/inter"
+                                    android:textColor="@color/fontGrey"
+                                    android:textSize="12sp"
+                                    android:padding="12dp"/>
+                            </com.google.android.material.textfield.TextInputLayout>
+
+                        </LinearLayout>
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:paddingTop="20dp"
+                        android:orientation="horizontal">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:id="@+id/textStartTime"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:text="Start Time:"
+                                android:textColor="@color/violet"
+                                android:textSize="12sp"
+                                android:textStyle="bold" />
+
+                            <EditText
+                                android:id="@+id/startTime"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:background="@drawable/edittext2_background"
+                                android:inputType="text"
+                                android:padding="12dp"
+                                android:text=""
+                                android:textColor="@android:color/black"
+                                android:textColorHint="@android:color/darker_gray"
+                                android:textSize="12sp"
+                                android:fontFamily="@font/inter"
+                                android:hint="Start Time"
+                                android:theme="@style/CustomEditTextTheme" />
+                        </LinearLayout>
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:paddingTop="20dp">
+
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:orientation="vertical"
+                            android:id="@+id/startDateSection">
+
+                            <TextView
+                                android:id="@+id/textStartDate"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:text="Start Date:"
+                                android:textColor="@color/violet"
+                                android:textSize="12sp"
+                                android:textStyle="bold" />
+
+                            <EditText
+                                android:id="@+id/startDate"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:hint="MM/DD/YYYY"
+                                android:focusable="false"
+                                android:fontFamily="@font/inter"
+                                android:background="@drawable/edittext2_background"
+                                android:padding="12dp"
+                                android:textColor="@android:color/black"
+                                android:textSize="12sp"
+                                android:theme="@style/CustomEditTextTheme" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:orientation="vertical"
+                            android:id="@+id/endDateSection"
+                            android:layout_marginLeft="20dp">
+
+                            <TextView
+                                android:id="@+id/textEndDate"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:text="End Date:"
+                                android:textColor="@color/violet"
+                                android:textSize="12sp"
+                                android:textStyle="bold" />
+
+                            <EditText
+                                android:id="@+id/endDate"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:hint="MM/DD/YYYY"
+                                android:focusable="false"
+                                android:fontFamily="@font/inter"
+                                android:background="@drawable/edittext2_background"
+                                android:padding="12dp"
+                                android:textSize="12sp"
+                                android:textColor="@color/black"
+                                android:theme="@style/CustomEditTextTheme" />
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:orientation="vertical"
+                            android:id="@+id/addSection"
+                            android:layout_marginLeft="20dp">
+
+                            <TextView
+                                android:id="@+id/add"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Add"
+                                android:textColor="@color/violet"
+                                android:textSize="12sp"
+                                android:textStyle="bold"
+                                android:layout_gravity="center"/>
+
+                            <ImageView
+                                android:id="@+id/addBt"
+                                android:layout_width="40dp"
+                                android:layout_height="40dp"
+                                android:src="@drawable/add"
+                                android:clickable="true"
+                                android:layout_gravity="center_vertical"
+                                android:layout_marginRight="15dp"/>
+
+                        </LinearLayout>
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/fertilityTracking"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:background="@drawable/sections_bg"
+                    android:clickable="true"
+                    android:layout_marginBottom="70dp">
+
+                    <TextView
+                        android:id="@+id/fertilityTrackingText"
+                        android:layout_width="wrap_content"
+                        android:layout_height="20dp"
+                        android:fontFamily="@font/inter"
+                        android:text="@string/fertilityTracking"
+                        android:textColor="@color/fontGrey"
+                        android:textStyle="bold"
+                        android:textSize="12sp"
+                        android:layout_margin="15dp"
+                        android:clickable="true"/>
+
+                    <View
+                        android:layout_width="0dp"
+                        android:layout_height="0dp"
+                        android:layout_weight="1" />
+
+                    <ImageView
+                        android:id="@+id/nextChatDetailsBt"
+                        android:layout_width="30dp"
+                        android:layout_height="30dp"
+                        android:layout_gravity="center"
+                        app:srcCompat="@drawable/fertility_tracking"
+                        android:clickable="true"
+                        android:layout_marginRight="15dp"/>
+
+                </LinearLayout>
+
+            </LinearLayout>
+        </ScrollView>
+
+    </LinearLayout>
+
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/bottom_navigation"
+        android:layout_width="match_parent"
+        android:layout_height="100dp"
+        android:background="@color/white"
+        app:labelVisibilityMode="labeled"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:menu="@menu/bottom_nav_menu" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

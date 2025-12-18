@@ -1,0 +1,414 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".SignUpActivity"
+    android:background="@color/grey">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="40dp"
+        android:orientation="vertical"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:id="@+id/imageView"
+            android:layout_width="match_parent"
+            android:layout_height="300dp"
+            app:srcCompat="@drawable/logo" />
+
+        <TextView
+            android:id="@+id/textView2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:fontFamily="@font/inter_extrabold"
+            android:text="Sign Up to NextGen"
+            android:textColor="@color/violet"
+            android:textSize="20sp" />
+
+        <!-- SECTION 1 -->
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/sectionOne"
+            android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/textView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="First Name:"
+            android:textColor="@color/violet"
+            android:fontFamily="@font/inter"
+            android:textSize="12sp"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/firstnameTxt"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="16dp"
+            android:fontFamily="@font/inter"
+            android:background="@drawable/edittext_background"
+            android:inputType="text"
+            android:padding="12dp"
+            android:text=""
+            android:textColor="@android:color/black"
+            android:textColorHint="@android:color/darker_gray"
+            android:textSize="12sp"
+            android:theme="@style/CustomEditTextTheme" />
+
+        <TextView
+            android:id="@+id/textView5"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Middle Name (Optional):"
+            android:fontFamily="@font/inter"
+            android:textColor="@color/violet"
+            android:textSize="12sp"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/middlenameTxt"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="16dp"
+            android:background="@drawable/edittext_background"
+            android:inputType="text"
+            android:padding="12dp"
+            android:fontFamily="@font/inter"
+            android:text=""
+            android:textColor="@android:color/black"
+            android:textColorHint="@android:color/darker_gray"
+            android:textSize="12sp"
+            android:theme="@style/CustomEditTextTheme" />
+
+        <TextView
+            android:id="@+id/textView1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Last Name:"
+            android:textColor="@color/violet"
+            android:textSize="12sp"
+            android:fontFamily="@font/inter"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/lastnameTxt"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="8dp"
+            android:background="@drawable/edittext_background"
+            android:inputType="text"
+            android:padding="12dp"
+            android:fontFamily="@font/inter"
+            android:text=""
+            android:textColor="@android:color/black"
+            android:textColorHint="@android:color/darker_gray"
+            android:textSize="12sp"
+            android:theme="@style/CustomEditTextTheme" />
+
+        <Button
+            android:id="@+id/continue1Bt"
+            android:layout_width="215dp"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:fontFamily="@font/inter"
+            android:layout_marginTop="15dp"
+            android:backgroundTint="@color/violet"
+            android:text="CONTINUE"
+            android:textColor="@android:color/white"
+            android:textStyle="bold" />
+    </LinearLayout>
+        </ScrollView>
+
+        <!-- Section 2 (Initially Hidden) -->
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/sectionTwo"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <ImageView
+                android:id="@+id/back_btn1"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:layout_marginVertical="10dp"
+                android:src="@drawable/back_arrow"
+                android:clickable="true" />
+
+            <!-- Sex -->
+            <TextView
+                android:id="@+id/textSex"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/inter"
+                android:text="Sex:"
+                android:textColor="@color/violet"
+                android:textSize="12sp"
+                android:textStyle="bold" />
+
+            <RadioGroup
+                android:id="@+id/sexGroup"
+                android:orientation="horizontal"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp">
+                <RadioButton
+                    android:id="@+id/male"
+                    android:text="Male"
+                    android:textColor="@color/fontGrey"
+                    android:layout_height="wrap_content"
+                    android:layout_width="match_parent"
+                    android:fontFamily="@font/inter"
+                    android:textSize="12dp"/>
+                <RadioButton
+                    android:id="@+id/female"
+                    android:text="Female"
+                    android:textColor="@color/fontGrey"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/inter"
+                    android:layout_width="match_parent"
+                    android:textSize="12dp"/>
+            </RadioGroup>
+
+            <!-- Birthdate -->
+            <TextView
+                android:id="@+id/textBday"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Birthdate (Must be at least 16 years old):"
+                android:fontFamily="@font/inter"
+                android:textColor="@color/violet"
+                android:textSize="12sp"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/birthdate"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="MM/DD/YYYY"
+                android:focusable="false"
+                android:fontFamily="@font/inter"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/edittext_background"
+                android:padding="12dp"
+                android:textSize="12sp"
+                android:theme="@style/CustomEditTextTheme" />
+
+            <!-- Phone Number -->
+
+            <TextView
+                android:id="@+id/textPhone"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Phone Number:"
+                android:textColor="@color/violet"
+                android:fontFamily="@font/inter"
+                android:textSize="12sp"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/phoneNumberTxt"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:fontFamily="@font/inter"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/edittext_background"
+                android:inputType="text"
+                android:padding="12dp"
+                android:text=""
+                android:textColor="@android:color/black"
+                android:textColorHint="@android:color/darker_gray"
+                android:textSize="12sp"
+                android:theme="@style/CustomEditTextTheme" />
+
+            <!-- Email -->
+
+            <TextView
+                android:id="@+id/textEmail"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/inter"
+                android:text="Email:"
+                android:textColor="@color/violet"
+                android:textSize="12sp"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/emailTxt"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/inter"
+                android:layout_marginTop="8dp"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/edittext_background"
+                android:inputType="text"
+                android:padding="12dp"
+                android:text=""
+                android:textColor="@android:color/black"
+                android:textColorHint="@android:color/darker_gray"
+                android:textSize="12sp"
+                android:theme="@style/CustomEditTextTheme" />
+
+            <Button
+                android:id="@+id/continue2Bt"
+                android:layout_width="215dp"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginTop="15dp"
+                android:fontFamily="@font/inter"
+                android:backgroundTint="@color/violet"
+                android:text="CONTINUE"
+                android:textColor="@android:color/white"
+                android:textStyle="bold" />
+        </LinearLayout>
+        </ScrollView>
+        <!-- SECTION 3 (Initially Hidden) -->
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+        <LinearLayout
+            android:id="@+id/sectionThree"
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:visibility="gone">
+
+            <ImageView
+                android:id="@+id/back_btn2"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:layout_marginVertical="10dp"
+                android:src="@drawable/back_arrow"
+                android:clickable="true" />
+
+            <TextView
+                android:id="@+id/textUserName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Username:"
+                android:textColor="@color/violet"
+                android:fontFamily="@font/inter"
+                android:textSize="12sp"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/usernameTxt"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/inter"
+                android:layout_marginTop="8dp"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/edittext_background"
+                android:inputType="text"
+                android:padding="12dp"
+                android:text=""
+                android:textColor="@android:color/black"
+                android:textColorHint="@android:color/darker_gray"
+                android:textSize="12sp"
+                android:theme="@style/CustomEditTextTheme" />
+
+            <TextView
+                android:id="@+id/textPassword"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Password:"
+                android:textColor="@color/violet"
+                android:textSize="12sp"
+                android:fontFamily="@font/inter"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/passwordTxt"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:fontFamily="@font/inter"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/edittext_background"
+                android:inputType="textPassword"
+                android:padding="12dp"
+                android:text=""
+                android:textColor="@android:color/black"
+                android:textColorHint="@android:color/darker_gray"
+                android:textSize="12sp"
+                android:theme="@style/CustomEditTextTheme" />
+
+            <TextView
+                android:id="@+id/textConfirmPassword"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Confirm Password:"
+                android:textColor="@color/violet"
+                android:textSize="12sp"
+                android:fontFamily="@font/inter"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/confirmpasswordTxt"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/edittext_background"
+                android:inputType="textPassword"
+                android:padding="12dp"
+                android:fontFamily="@font/inter"
+                android:text=""
+                android:textColor="@android:color/black"
+                android:textColorHint="@android:color/darker_gray"
+                android:textSize="12sp"
+                android:theme="@style/CustomEditTextTheme" />
+
+            <Button
+                android:id="@+id/signUpBt"
+                android:layout_width="215dp"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:fontFamily="@font/inter"
+                android:layout_marginTop="15dp"
+                android:backgroundTint="@color/violet"
+                android:text="SIGN UP"
+                android:textColor="@android:color/white"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+        </ScrollView>
+
+        <TextView
+            android:id="@+id/textSignIn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="30dp"
+            android:fontFamily="@font/inter"
+            android:text="@string/haveAccountAlready"
+            android:textAlignment="center"
+            android:clickable="true"
+            android:focusable="true"
+            android:textSize="12sp" />
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

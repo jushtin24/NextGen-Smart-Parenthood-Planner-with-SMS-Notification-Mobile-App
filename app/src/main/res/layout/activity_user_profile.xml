@@ -1,0 +1,591 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/grey"
+    tools:context=".UserProfileActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="40dp"
+        android:orientation="vertical"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="25dp"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:id="@+id/logo"
+                android:layout_width="70dp"
+                android:layout_height="70dp"
+                app:srcCompat="@drawable/logo_no_text" />
+
+            <TextView
+                android:id="@+id/textView2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginHorizontal="8dp"
+                android:fontFamily="@font/inter_extrabold"
+                android:text="User Account"
+                android:textColor="@color/fontGrey"
+                android:textSize="24sp" />
+
+        </LinearLayout>
+
+        <ScrollView
+            android:id="@+id/sectionOne"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fillViewport="true">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:id="@+id/mainLayout"
+                android:orientation="vertical"
+                android:paddingBottom="40dp">
+
+                <TextView
+                    android:id="@+id/textView3"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="10dp"
+                    android:fontFamily="@font/inter_extrabold"
+                    android:text="User Account Information"
+                    android:textColor="@color/fontGrey"
+                    android:textSize="20sp" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:background="@drawable/sections_bg"
+                    android:id="@+id/userAccountInfo"
+                    android:padding="15dp">
+
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="match_parent"
+                        android:orientation="vertical">
+
+                        <ImageView
+                            android:id="@+id/profile"
+                            android:layout_width="70dp"
+                            android:layout_height="70dp"
+                            android:layout_gravity="center_vertical"
+                            android:background="@drawable/circle_mask"
+                            android:clickable="true"
+                            android:clipToOutline="true"
+                            android:scaleType="centerCrop"
+                            android:src="@drawable/placeholder_image" />
+
+                        <TextView
+                            android:id="@+id/changeProfilePicture"
+                            android:layout_width="70dp"
+                            android:layout_height="wrap_content"
+                            android:clickable="true"
+                            android:fontFamily="@font/inter"
+                            android:text="@string/changeProfilePic"
+                            android:textColor="@color/violet"
+                            android:layout_marginBottom="10dp"
+                            android:textSize="12sp"
+                            android:ellipsize="none"
+                            android:singleLine="false"
+                            android:textAlignment="center"/>
+
+                    </LinearLayout>
+
+
+                    <LinearLayout
+                        android:layout_width="130dp"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:layout_marginLeft="10dp">
+
+                        <TextView
+                            android:id="@+id/userFirstName"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/inter_extrabold"
+                            android:text="First Name"
+                            android:textColor="@color/fontGrey"
+                            android:textSize="18sp" />
+
+                        <TextView
+                            android:id="@+id/userLastName"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/inter_extrabold"
+                            android:text="Last Name"
+                            android:textColor="@color/fontGrey"
+                            android:textSize="18sp" />
+
+                        <TextView
+                            android:id="@+id/userBday"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:clickable="true"
+                            android:fontFamily="@font/inter"
+                            android:text="Birthday"
+                            android:textColor="@color/fontGrey"
+                            android:textSize="12sp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:id="@+id/userPhoneNumber"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:clickable="true"
+                            android:fontFamily="@font/inter"
+                            android:text="Phone Number"
+                            android:textColor="@color/fontGrey"
+                            android:textSize="12sp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:id="@+id/userSex"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:clickable="true"
+                            android:fontFamily="@font/inter"
+                            android:text="Gender"
+                            android:textColor="@color/fontGrey"
+                            android:textSize="12sp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:id="@+id/userAddress"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/inter"
+                            android:text="Address"
+                            android:textColor="@color/fontGrey"
+                            android:textSize="12sp"
+                            android:textStyle="bold" />
+
+                    </LinearLayout>
+
+                    <View
+                        android:layout_width="0dp"
+                        android:layout_height="0dp"
+                        android:layout_weight="1" />
+
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="match_parent"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:id="@+id/editProfile"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:clickable="true"
+                            android:fontFamily="@font/inter"
+                            android:text="@string/editProfile"
+                            android:textColor="@color/violet"
+                            android:layout_marginBottom="10dp"
+                            android:textSize="12sp" />
+
+                        <TextView
+                            android:id="@+id/editAddress"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:clickable="true"
+                            android:fontFamily="@font/inter"
+                            android:text="@string/editAddress"
+                            android:textColor="@color/violet"
+                            android:layout_marginTop="20dp"
+                            android:layout_marginBottom="10dp"
+                            android:textSize="12sp" />
+                    </LinearLayout>
+
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/textView8"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    android:layout_marginBottom="10dp"
+                    android:fontFamily="@font/inter_extrabold"
+                    android:text="Valid ID"
+                    android:textColor="@color/fontGrey"
+                    android:textSize="20sp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:background="@drawable/sections_bg"
+                android:id="@+id/validID"
+                android:padding="15dp">
+
+                <ImageView
+                    android:id="@+id/validIdPreview"
+                    android:layout_width="150dp"
+                    android:layout_height="100dp"
+                    android:background="@drawable/circle_mask"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/id_placeholder" />
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:layout_marginLeft="20dp">
+
+                    <TextView
+                        android:id="@+id/uploadValidID"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:clickable="true"
+                        android:fontFamily="@font/inter"
+                        android:text="@string/getVerified"
+                        android:textColor="@color/violet"
+                        android:textSize="12sp" />
+
+                    <TextView
+                        android:id="@+id/uploadID"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:clickable="true"
+                        android:fontFamily="@font/inter"
+                        android:text="Upload your Valid ID Here to Get Verified"
+                        android:textColor="@color/fontGrey"
+                        android:textSize="12sp"
+                        android:textStyle="bold"/>
+
+                    <TextView
+                        android:id="@+id/philHealth"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:clickable="true"
+                        android:fontFamily="@font/inter"
+                        android:text="Preferably your PhilHealth ID"
+                        android:textColor="@color/fontGrey"
+                        android:textSize="12sp" />
+
+                </LinearLayout>
+
+
+            </LinearLayout>
+
+                <TextView
+                    android:id="@+id/textView9"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    android:layout_marginBottom="10dp"
+                    android:fontFamily="@font/inter_extrabold"
+                    android:text="Connect to your Google Account"
+                    android:textColor="@color/fontGrey"
+                    android:textSize="20sp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:background="@drawable/sections_bg"
+                android:id="@+id/googleAccount"
+                android:padding="15dp">
+
+                <ImageView
+                    android:id="@+id/imageView2"
+                    android:layout_width="80dp"
+                    android:layout_height="80dp"
+                    app:srcCompat="@drawable/google_logo" />
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/connectToGoogle"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="20dp"
+                        android:clickable="true"
+                        android:layout_gravity="center_vertical"
+                        android:fontFamily="@font/inter_extrabold"
+                        android:text="@string/connectGoogle"
+                        android:textColor="@color/violet"
+                        android:textSize="15sp" />
+
+                    <TextView
+                        android:id="@+id/infoTxt"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:clickable="true"
+                        android:fontFamily="@font/inter"
+                        android:layout_gravity="center_vertical"
+                        android:text="For Google Calendar Syncing"
+                        android:layout_marginLeft="20dp"
+                        android:textColor="@color/fontGrey"
+                        android:textSize="12sp" />
+                </LinearLayout>
+            </LinearLayout>
+
+                <TextView
+                    android:id="@+id/textView4"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    android:layout_marginBottom="10dp"
+                    android:fontFamily="@font/inter_extrabold"
+                    android:text="Category"
+                    android:textColor="@color/fontGrey"
+                    android:textSize="20sp" />
+
+            <LinearLayout
+                android:id="@+id/userCategory"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="@drawable/sections_bg"
+                android:padding="15dp">
+
+                <ImageView
+                    android:id="@+id/userCategoryPicture"
+                    android:layout_width="200dp"
+                    android:layout_height="200dp"
+                    android:layout_gravity="center"
+                    app:srcCompat="@drawable/preventing" />
+
+                <TextView
+                    android:id="@+id/userCategoryTitle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/inter"
+                    android:textStyle="bold"
+                    android:layout_gravity="center"
+                    android:text="Preventing Pregnancy"
+                    android:textColor="@color/fontGrey"
+                    android:textSize="18sp" />
+
+                <TextView
+                    android:id="@+id/editCategory"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:clickable="true"
+                    android:layout_gravity="center"
+                    android:fontFamily="@font/inter"
+                    android:text="@string/editCategory"
+                    android:textColor="@color/violet"
+                    android:textSize="12sp" />
+
+            </LinearLayout>
+
+                <TextView
+                    android:id="@+id/textView5"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    android:layout_marginBottom="10dp"
+                    android:fontFamily="@font/inter_extrabold"
+                    android:text="Medical Information"
+                    android:textColor="@color/fontGrey"
+                    android:textSize="20sp" />
+
+            <LinearLayout
+                android:id="@+id/userMedicalInformation"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="@drawable/sections_bg"
+                android:padding="15dp">
+
+                <TextView
+                    android:id="@+id/question1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/inter"
+                    android:textStyle="bold"
+                    android:text="😷 Past Illnesses:"
+                    android:textColor="@color/fontGrey"
+                    android:textSize="12sp" />
+
+                <TextView
+                    android:id="@+id/userPastIllnesses"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/inter"
+                    android:text="Past Illnesses Here"
+                    android:textColor="@color/fontGrey"
+                    android:layout_marginLeft="19dp"
+                    android:textSize="12sp" />
+
+                <TextView
+                    android:id="@+id/question2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/inter"
+                    android:textStyle="bold"
+                    android:layout_marginTop="10dp"
+                    android:text="🏥 Surgeries and Hospitalizations:"
+                    android:textColor="@color/fontGrey"
+                    android:textSize="12sp" />
+
+                <TextView
+                    android:id="@+id/userSurgeriesandHospitalizations"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/inter"
+                    android:text="Surgeries and Hospitalizations Here"
+                    android:textColor="@color/fontGrey"
+                    android:layout_marginLeft="19dp"
+                    android:textSize="12sp" />
+
+                <TextView
+                    android:id="@+id/question3"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/inter"
+                    android:textStyle="bold"
+                    android:layout_marginTop="10dp"
+                    android:text="🩺 Family Medical History:"
+                    android:textColor="@color/fontGrey"
+                    android:textSize="12sp" />
+
+                <TextView
+                    android:id="@+id/userFamilyMedicalHistory"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/inter"
+                    android:text="Family Medical History Here"
+                    android:textColor="@color/fontGrey"
+                    android:layout_marginLeft="19dp"
+                    android:textSize="12sp" />
+
+                <TextView
+                    android:id="@+id/question4"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/inter"
+                    android:textStyle="bold"
+                    android:layout_marginTop="10dp"
+                    android:text="🦠 Allergy:"
+                    android:textColor="@color/fontGrey"
+                    android:textSize="12sp" />
+
+                <TextView
+                    android:id="@+id/userAllergy"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/inter"
+                    android:text="Allergy Here"
+                    android:textColor="@color/fontGrey"
+                    android:layout_marginLeft="19dp"
+                    android:textSize="12sp" />
+
+                <TextView
+                    android:id="@+id/question5"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/inter"
+                    android:textStyle="bold"
+                    android:layout_marginTop="10dp"
+                    android:text="🏀 Lifestyle:"
+                    android:textColor="@color/fontGrey"
+                    android:textSize="12sp" />
+
+                <TextView
+                    android:id="@+id/userLifestyle"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/inter"
+                    android:text="Lifestyle Here"
+                    android:textColor="@color/fontGrey"
+                    android:layout_marginLeft="19dp"
+                    android:textSize="12sp" />
+
+                <TextView
+                    android:id="@+id/question6"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/inter"
+                    android:textStyle="bold"
+                    android:layout_marginTop="10dp"
+                    android:text="💼 Occupation:"
+                    android:textColor="@color/fontGrey"
+                    android:textSize="12sp" />
+
+                <TextView
+                    android:id="@+id/userOccupation"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/inter"
+                    android:text="Occupation Here"
+                    android:textColor="@color/fontGrey"
+                    android:layout_marginLeft="19dp"
+                    android:textSize="12sp" />
+
+                <TextView
+                    android:id="@+id/editMedicalInfo"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:clickable="true"
+                    android:layout_gravity="right"
+                    android:layout_margin="10dp"
+                    android:fontFamily="@font/inter"
+                    android:text="@string/editMedicalInfo"
+                    android:textColor="@color/violet"
+                    android:textSize="12sp" />
+
+            </LinearLayout>
+
+                <TextView
+                    android:id="@+id/deleteAccount"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/inter"
+                    android:textStyle="bold"
+                    android:text="@string/deleteAccount"
+                    android:textColor="@color/red"
+                    android:layout_marginVertical="20dp"
+                    android:background="@drawable/sections_bg"
+                    android:padding="10dp"
+                    android:clickable="true"
+                    android:layout_gravity="right"
+                    android:textSize="12sp" />
+
+                <Button
+                    android:id="@+id/logoutBt"
+                    android:layout_width="215dp"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:layout_marginTop="10dp"
+                    android:layout_marginBottom="30dp"
+                    android:backgroundTint="@color/violet"
+                    android:text="LOGOUT"
+                    android:textColor="@android:color/white"
+                    android:textStyle="bold" />
+
+            </LinearLayout>
+        </ScrollView>
+
+    </LinearLayout>
+
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/bottom_navigation"
+        android:layout_width="match_parent"
+        android:layout_height="100dp"
+        android:background="@color/white"
+        app:labelVisibilityMode="labeled"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:menu="@menu/bottom_nav_menu" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

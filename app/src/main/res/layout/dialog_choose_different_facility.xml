@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/sections_bg"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Select a Different Facility Near You"
+        android:fontFamily="@font/inter"
+        android:textStyle="bold"
+        android:textColor="@color/fontGrey"
+        android:textSize="18sp"
+        android:layout_marginBottom="12dp" />
+
+    <Spinner
+        android:id="@+id/selectHealthFacility"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/sections2_bg"
+        android:padding="12dp"
+        android:layout_marginBottom="12dp" />
+
+    <Button
+        android:id="@+id/btnSubmit"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="SUBMIT"
+        android:fontFamily="@font/inter_extrabold"
+        android:backgroundTint="@color/violet"
+        android:textColor="@android:color/white"/>
+</LinearLayout>

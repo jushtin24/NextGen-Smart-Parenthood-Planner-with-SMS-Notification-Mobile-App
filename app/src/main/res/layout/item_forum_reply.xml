@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/sections_bg"
+    android:padding="20dp"
+    android:layout_margin="20dp">
+
+    <TextView
+        android:id="@+id/tvReply"
+        android:layout_height="wrap_content"
+        android:layout_width="wrap_content"
+        android:text="Response"
+        android:textColor="@color/fontGrey"
+        android:fontFamily="@font/inter_extrabold"
+        />
+
+    <View
+        android:id="@+id/divider2"
+        android:layout_width="match_parent"
+        android:layout_height="2dp"
+        android:layout_marginVertical="5dp"
+        android:background="?android:attr/listDivider" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/tvReplyUser"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textStyle="bold"
+            android:text="Admin"
+            android:textColor="@color/blue"
+            android:textSize="12sp"
+            android:fontFamily="@font/inter" />
+
+        <TextView
+            android:id="@+id/tvReplyTime"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="30dp"
+            android:text="30 mins ago"
+            android:textColor="@color/fontGrey"
+            android:textSize="12sp"
+            android:fontFamily="@font/inter" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tvReplyContent"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="10dp"
+        android:layout_marginTop="10dp"
+        android:text="Reply Content"
+        android:textColor="@color/fontGrey"
+        android:textSize="12sp"
+        android:fontFamily="@font/inter" />
+
+</LinearLayout>

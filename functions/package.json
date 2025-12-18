@@ -1,0 +1,23 @@
+{
+  "main": "lib/index.js",
+  "engines": { "node": "20" },
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc -w",
+    "clean": "rimraf lib",
+    "deploy": "firebase deploy --only functions",
+    "serve": "firebase emulators:start --only functions"
+  },
+  "dependencies": {
+    "axios": "^1.7.0",
+    "firebase-admin": "^12.5.0",
+    "firebase-functions": "^4.5.0",
+    "luxon": "^3.4.4"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "@types/node": "^20.11.0",
+    "rimraf": "^5.0.0"
+  }
+}
